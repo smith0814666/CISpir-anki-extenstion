@@ -4,7 +4,7 @@ CISpir は YouTube や Bilibili の動画を語学の教室に変えます。好
 
 • YouTube、Bilibili、HackerTube（埋め込みの YouTube 動画）に対応
 • 動画の字幕（自動生成字幕を含む）を読み込み、一覧から字幕トラックを切り替え可能
-• 字幕がない動画でも、音声認識サービス（Groq、SiliconFlow、OpenAI、またはローカルの Whisper サーバー）で AI 字幕を生成
+• 字幕がない動画でも、お好みの音声認識サービス（ご自身のパソコンで動くものも可）で AI 字幕を生成
   – 高速バックグラウンドモード：動画をミュート・2 倍速で自動再生し、見ていなくても文字起こしが完了
   – 再生しながら生成：視聴に合わせて字幕が順に表示
   – 認識を間違えた行だけを再認識することも可能
@@ -33,7 +33,7 @@ CISpir は YouTube や Bilibili の動画を語学の教室に変えます。好
 • 文法解説：文の構造、文法ポイント、難しい箇所、全体の説明
 • フレーズ抽出：文から学ぶ価値のある単語やフレーズを取り出し、選んだものをまとめて Anki に保存
 • 動画の要約：概要、トピック、発音付きの重要語彙、難易度
-• AI サービスを自由に選択：DeepSeek、OpenAI、Anthropic Claude、Google Gemini、OpenRouter、xAI Grok、Mistral、Groq、Moonshot Kimi、Alibaba Qwen、Zhipu GLM、SiliconFlow、ローカルの Ollama、または任意の OpenAI 互換エンドポイント
+• 主要な AI サービスのほとんど、パソコン上で動くローカルモデル、任意の OpenAI 互換エンドポイントに対応
 • ご自身の API キーを使い、料金はサービス提供元に直接支払い。CISpir は一切料金を受け取りません
 
 ━━━ その他 ━━━

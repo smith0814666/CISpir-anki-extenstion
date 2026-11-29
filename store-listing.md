@@ -4,7 +4,7 @@ CISpir turns YouTube and Bilibili videos into your language classroom. Watch wha
 
 • Works on YouTube, Bilibili and HackerTube (embedded YouTube videos)
 • Loads the video's own captions, including auto-generated tracks; pick any track from the list
-• No captions? Generate AI subtitles with a speech-to-text service (Groq, SiliconFlow, OpenAI, or a local Whisper server)
+• No captions? Generate AI subtitles with a speech-to-text service of your choice, including one running on your own computer
   – Fast background mode: plays the video muted at 2× and transcribes it without you watching
   – Live mode: subtitles appear as you watch
   – Re-recognize any single line that came out wrong
@@ -33,7 +33,7 @@ CISpir turns YouTube and Bilibili videos into your language classroom. Watch wha
 • Grammar analysis: sentence structure, grammar points, difficult spots and an overall explanation
 • Extract chunks: pull useful words and phrases from a line and save the ones you want as cards
 • Video summary: overview, topics, key vocabulary with pronunciation, and difficulty level
-• Use the AI provider you prefer: DeepSeek, OpenAI, Anthropic Claude, Google Gemini, OpenRouter, xAI Grok, Mistral, Groq, Moonshot Kimi, Alibaba Qwen, Zhipu GLM, SiliconFlow, local Ollama, or any OpenAI-compatible endpoint
+• Works with most major AI providers, a local model on your own computer, or any OpenAI-compatible endpoint
 • You pay the provider directly with your own key; CISpir charges nothing
 
 ━━━ Other ━━━
