@@ -139,7 +139,7 @@ CISpir 即将上架 Google Chrome 应用商店（Chrome Web Store）。上架后
 首先你需要获取插件文件：
 
 1. 访问 [github.com/smith0814666/CISpir-anki-extenstion/releases](https://github.com/smith0814666/CISpir-anki-extenstion/releases)
-2. 在最新版本（Latest）下，下载 **CISpir1.1.0.zip**
+2. 在最新版本（Latest）下，下载 **CISpir2.0.zip**
 3. 下载完成后，**解压 ZIP 文件**到你电脑上的任意位置（比如桌面）
 4. 确认解压后的文件夹里有 `dist` 这个子文件夹。
 

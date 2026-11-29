@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/icons/logo-inline.png" alt="CISpir" height="64"></p>
+
 # CISpir
 
 一款把 YouTube 字幕存入 Anki 的浏览器插件 · A Chrome extension that turns YouTube subtitles into Anki cards · YouTube の字幕を Anki カードに変換する拡張機能
